@@ -1,0 +1,9 @@
+.phone-item {
+  text-align: center; /* Centers the image and text */
+  margin: 20px;
+}
+
+.phone-name {
+  margin-top: 10px;
+  font-weight: bold;
+}
